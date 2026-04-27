@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: rgb(242, 242, 250);
+        font-family: Arial, sans-serif;
+    }
+    h1{
+        color: rgb(122, 122, 233);
+        text-align: center;
+        font-family:impact;
+        font-weight:bold;
+    }
+    form{
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f7f1ff;
+        border: 2px solid rgb(122, 122, 233);
+    }
+    label, p{
+        display: block;
+        margin-bottom: 2px;
+        color: #555;
+        margin: 0 auto;
+        width: 50%;
+    }
+    input[type="radio"],input[type="checkbox"]{
+        margin:  auto;
+        width: 50%;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="date"],
+    select{
+        padding: 8px;
+        margin: auto;
+        width: 50%;
+        border: 2px solid rgb(154, 154, 168);
+        display: block;
+        text-align: center;
+    }
+    input[type="submit"]{
+        width: 35%;
+        background-color: rgb(122, 122, 233);
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+    }
+    .error{
+        color: red;
+        font-family: impact;
+        margin: auto;
+        width: 50%;
+        display: block
+    }
+</style>
+<body>
+    <h1>Quick Form!</h1>
+
+    <form onsubmit="return validateForm()">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name"> <br>
+    <span class="error"></span><br>
+    <label for="bday">Birthdate</label>
+    <input type="date" id="bday" name="bday"><br>
+    <span class="error"></span><br>
+    <label for="sex">Sex</label>
+    <label for="male">Male</label>
+    <input type="radio" id="male" name="sex" value="male">
+    <label for="female">Female</label><br>
+    <input type="radio" id="female" name="sex" value="female">
+    <span class="error"></span><br>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email"><br>
+    <span class="error"></span><br>
+    <label for="username">Username</label>
+    <input type="text" id="username" name="username"><br>
+    <span class="error"></span><br>
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password"><br>
+    <span class="error"></span><br>
+    <label for="cpassword">Confirm Password</label>
+    <input type="password" id="cpassword" name="cpassword"><br>
+    <span class="error"></span><br>
+    
+    <br>
+    <label for="sq1">What kind of medium do you prefer</label>
+    <br>
+    <select name="sq1" id="sq1">
+        <option>-choose-</option>
+        <option value="paint" name="sq1">paint</option>
+        <option value="cpencils" name="sq1">color pencils</option>
+        <option value="markers" name="sq1">markers</option>
+        <option value="other" name="sq1">other</option>
+    </select><br>
+    <span class="error"></span><br>
+
+    <p>If you like drawing, what kind of art are you doing?</p>
+    <input type="checkbox" id="DArt" name="sq2" value="DArt">
+    <label for="DArt">Digital Art</label><br>
+    <input type="checkbox" id="TArt" name="sq2" value="TArt">
+    <label for="TArt">Traditional Art</label><br>
+    <input type="checkbox" id="non" name="sq2" value="non">
+    <label for="non">I don't draw</label><br>
+    <span class="error"></span><br>
+
+    <br>
+    <label for="sq3">Do you like looking at art?</label>
+    <br>
+    <select name="sq3" id="sq3">
+        <option>-choose-</option>
+        <option value="o1" name="sq3">yess!!!</option>
+        <option value="o2" name="sq3">kinda!</option>
+        <option value="o3" name="sq3">no</option>
+        <option value="o4" name="sq3">unsure</option>
+    </select><br>
+    <span class="error"></span><br>
+
+    <br>
+    <input type="submit" value="Let's see the beauty of art!!" >
+    </form>
+    <span id="success"></span>
+
+    <script src="script.js"></script>
+</body>
+</html>
